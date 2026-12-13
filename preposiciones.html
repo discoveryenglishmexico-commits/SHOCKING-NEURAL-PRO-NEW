@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preposiciones | SHOCKING-NEURAL</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0A0E27; --glass: rgba(255,255,255,0.05); --border: rgba(255,255,255,0.12);
+  --gold: #FFD700; --orange: #F27D26; --emerald: #00FF9D;
+  --text: #F5F2ED; --muted: #8A94A6; --error: #FF4444;
+}
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+.container { max-width:1000px; margin:0 auto; padding:0 20px; }
+
+.top-nav { display:flex; justify-content:space-between; align-items:center; padding:20px 0; border-bottom:1px solid var(--border); margin-bottom:40px; }
+.btn-small { padding:8px 16px; background:var(--glass); border:1px solid var(--border); border-radius:20px; color:var(--text); text-decoration:none; font-size:0.85rem; transition:0.3s; display:flex; align-items:center; gap:8px; }
+.btn-small:hover { border-color:var(--gold); color:var(--gold); }
+
+.module-header { text-align:center; margin-bottom:50px; }
+.module-header h1 { font-family:'Orbitron',sans-serif; font-size:2.2rem; color:var(--gold); margin-bottom:10px; }
+.module-header p { color:var(--muted); font-size:1.1rem; }
+
+.content-block {
+  background:var(--glass); backdrop-filter:blur(16px); border:1px solid var(--border);
+  border-radius:16px; padding:30px; margin-bottom:30px; border-left:4px solid var(--gold);
+}
+.content-block h2 { font-family:'Orbitron',sans-serif; color:var(--gold); font-size:1.3rem; margin-bottom:15px; display:flex; align-items:center; gap:10px; }
+.content-block h3 { color:var(--orange); font-size:1.1rem; margin:20px 0 10px; }
+.content-block p, .content-block li { color:var(--text); margin-bottom:10px; font-size:1rem; }
+.content-block ul { padding-left:20px; margin-bottom:15px; }
+
+.highlight-box { background:rgba(255,215,0,0.1); border-left:3px solid var(--gold); padding:15px; margin:15px 0; border-radius:0 8px 8px 0; }
+.warning-box { background:rgba(255,68,68,0.1); border-left:3px solid var(--error); padding:15px; margin:15px 0; border-radius:0 8px 8px 0; color:#ff8888; }
+.nbf-box { background:rgba(242,125,38,0.1); border-left:3px solid var(--orange); padding:15px; margin:15px 0; border-radius:0 8px 8px 0; }
+
+.example-box {
+  background:rgba(0,0,0,0.4); border:1px solid var(--border);
+  border-radius:8px; padding:15px; margin:10px 0;
+}
+.example-box .en { color:var(--emerald); font-weight:600; margin-bottom:5px; display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.example-box .es { color:var(--muted); font-size:0.95rem; }
+
+.audio-btn {
+  display:inline-flex; align-items:center; justify-content:center;
+  width:32px; height:32px; background:var(--gold); border:none;
+  border-radius:50%; color:#000; cursor:pointer; margin-left:10px;
+  transition:0.3s; font-size:0.9rem; flex-shrink:0;
+}
+.audio-btn:hover { background:var(--emerald); transform:scale(1.1); }
+
+.quiz-option {
+  display:block; width:100%; padding:15px; margin-bottom:10px; background:rgba(0,0,0,0.3);
+  border:1px solid var(--border); border-radius:8px; color:var(--text); text-align:left;
+  cursor:pointer; transition:0.3s; font-size:1rem;
+}
+.quiz-option:hover { border-color:var(--gold); background:rgba(255,215,0,0.05); }
+.quiz-option.correct { border-color:var(--emerald); background:rgba(0,255,157,0.2); color:var(--emerald); }
+.quiz-option.wrong { border-color:var(--error); background:rgba(255,68,68,0.2); color:var(--error); }
+.feedback { margin-top:10px; padding:10px; border-radius:8px; display:none; font-weight:600; }
+
+.bottom-nav { display:flex; justify-content:space-between; margin:60px 0 40px; flex-wrap:wrap; gap:15px; }
+.btn-nav {
+  padding:15px 30px; border-radius:30px; text-decoration:none; font-weight:700;
+  display:flex; align-items:center; gap:10px; transition:0.3s;
+}
+.btn-prev { background:var(--glass); border:1px solid var(--border); color:var(--text); }
+.btn-prev:hover { border-color:var(--gold); }
+.btn-next { background:linear-gradient(135deg, var(--gold), var(--orange)); color:#000; border:none; }
+.btn-next:hover { transform:translateY(-3px); box-shadow:0 10px 25px rgba(255,215,0,0.3); }
+
+@media(max-width:768px) {
+  .top-nav { flex-direction:column; gap:10px; }
+  .bottom-nav { flex-direction:column; }
+  .btn-nav { width:100%; justify-content:center; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <nav class="top-nav">
+    <a href="elementos.html" class="btn-small">← Hub de Elementos</a>
+    <a href="https://discoveryenglishmexico-commits.github.io/SHOCKING-NEURAL-PRO-NEW/onboarding.html" class="btn-small">🏠 SHOCKING-NEURAL</a>
+  </nav>
+
+  <div class="module-header">
+    <h1>📍 Preposiciones (Prepositions)</h1>
+    <p>Complementos que otorgan valor verbal. Clave para el cerebro hispano por la ausencia de verbos naturales en inglés.</p>
+  </div>
+
+  <div class="content-block">
+    <h2>🧠 Concepto Neurocognitivo</h2>
+    <p>Las preposiciones son uno de los aspectos del inglés que más cuesta aprender a los hablantes de lengua española. Su relevancia está ligada a la <strong>ausencia de verbos naturales</strong>, tal como los concibe el cerebro hispano.</p>
+    <p>Las preposiciones forman parte de los <strong>siete elementos determinantes</strong>, ya que su función va más allá del lugar que ocupan en las oraciones. Son complementos que otorgan un valor verbal que, en español, encontramos exclusivamente en el verbo.</p>
+    
+    <div class="warning-box">
+      <strong>⚠️ Regla de Oro NBF:</strong> Las preposiciones <strong>NO deben traducirse</strong> ni inferirse según el contexto. Para el cerebro hispano, este contenido no es "básico". Se recomienda memorizar las diferentes variaciones y usos según sean de <strong>lugar, movimiento o tiempo</strong>.
+    </div>
+
+    <div class="highlight-box">
+      <strong>📌 Regla estructural:</strong> Las preposiciones siempre van seguidas por un <strong>nombre funcionando como sustantivo</strong>, no con un verbo activado (aunque sí aplican en la forma compuesta con el sufijo -ing).
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>🔑 Las Tres Reinas: IN / AT / ON</h2>
+    <p>Son unas de las preposiciones más comunes que se pueden usar para indicar <strong>lugar o tiempo</strong>. Cada una tiene un enfoque cognitivo diferente.</p>
+
+    <h3>📦 IN — "Dentro de / En"</h3>
+    <p><strong>Interpretaciones:</strong> en, dentro, dentro de</p>
+    <p><strong>Uso (lugar):</strong> Se usa para indicar tanto espacios cerrados como espacios abiertos. Lo utilizamos para indicar que algo está dentro de una cosa, en un lugar cerrado, o en el interior de algo físicamente. También se utiliza para indicar que se está en un lugar geográfico.</p>
+    
+    <div class="example-box">
+      <div class="en">The book is <strong>in</strong> the bag. <button class="audio-btn" onclick="speak('The book is in the bag')">🔊</button></div>
+      <div class="es">El libro está dentro de la bolsa.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">She lives <strong>in</strong> Mexico. <button class="audio-btn" onclick="speak('She lives in Mexico')">🔊</button></div>
+      <div class="es">Ella vive en México (lugar geográfico).</div>
+    </div>
+    <div class="example-box">
+      <div class="en">The keys are <strong>in</strong> the drawer. <button class="audio-btn" onclick="speak('The keys are in the drawer')">🔊</button></div>
+      <div class="es">Las llaves están dentro del cajón.</div>
+    </div>
+
+    <p><strong>Uso (tiempo):</strong> Lo utilizamos con meses, años, épocas, partes del día y períodos de tiempo.</p>
+    <div class="example-box">
+      <div class="en">I was born <strong>in</strong> 1990. <button class="audio-btn" onclick="speak('I was born in 1990')">🔊</button></div>
+      <div class="es">Nací en 1990.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">We travel <strong>in</strong> summer. <button class="audio-btn" onclick="speak('We travel in summer')">🔊</button></div>
+      <div class="es">Viajamos en verano.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">I work <strong>in</strong> the morning. <button class="audio-btn" onclick="speak('I work in the morning')">🔊</button></div>
+      <div class="es">Trabajo en la mañana.</div>
+    </div>
+
+    <h3>📍 AT — "En / A / Cerca de"</h3>
+    <p><strong>Interpretaciones:</strong> en, a, al, cerca de, junto a (en contacto con)</p>
+    <p><strong>Uso (lugar):</strong> Se emplea delante de edificios (casas, aeropuertos, universidades) y para hacer referencia a acontecimientos o eventos (reuniones, fiestas, conciertos, actividades deportivas). También se utiliza antes de expresiones como <em>top</em> (parte superior), <em>bottom</em> (parte inferior) y <em>the end of</em> (al final de), así como después de la palabra <em>arrive</em> cuando nos referimos a lugares específicos que no sean ciudades o países.</p>
+
+    <div class="nbf-box">
+      <strong>🧠 Enfoque NBF (Contraste cognitivo con IN):</strong><br>
+      Esta preposición concibe el lugar de forma <strong>amplia, general o como un simple punto de referencia</strong>. A diferencia de IN, AT puede señalar "la universidad" como una idea global, sin especificar en cuál de sus múltiples áreas nos encontramos. En cambio, si hablamos del salón de artes, que es un espacio físico delimitado dentro de esa universidad, usamos IN.
+    </div>
+
+    <div class="example-box">
+      <div class="en">She is <strong>at</strong> the university. <button class="audio-btn" onclick="speak('She is at the university')">🔊</button></div>
+      <div class="es">Ella está en la universidad (idea general, punto de referencia).</div>
+    </div>
+    <div class="example-box">
+      <div class="en">We met <strong>at</strong> the party. <button class="audio-btn" onclick="speak('We met at the party')">🔊</button></div>
+      <div class="es">Nos conocimos en la fiesta (evento).</div>
+    </div>
+    <div class="example-box">
+      <div class="en">I arrived <strong>at</strong> the airport. <button class="audio-btn" onclick="speak('I arrived at the airport')">🔊</button></div>
+      <div class="es">Llegué al aeropuerto.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">The book is <strong>at</strong> the top of the shelf. <button class="audio-btn" onclick="speak('The book is at the top of the shelf')">🔊</button></div>
+      <div class="es">El libro está en la parte superior del estante.</div>
+    </div>
+
+    <p><strong>Uso (tiempo):</strong> Lo utilizamos delante de la hora y de fiestas.</p>
+    <div class="example-box">
+      <div class="en">The meeting is <strong>at</strong> 9:00 AM. <button class="audio-btn" onclick="speak('The meeting is at 9 AM')">🔊</button></div>
+      <div class="es">La reunión es a las 9:00 AM.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">We celebrate <strong>at</strong> Christmas. <button class="audio-btn" onclick="speak('We celebrate at Christmas')">🔊</button></div>
+      <div class="es">Celebramos en Navidad.</div>
+    </div>
+
+    <h3>📄 ON — "Sobre / Encima de / En"</h3>
+    <p><strong>Interpretaciones:</strong> en, sobre, encima de algo, tocando</p>
+    <p><strong>Uso (lugar):</strong> Se coloca delante de nombres de lugares con base como mesas, suelos, etc., cuando nos referimos a partes de una habitación como el techo o la pared y para indicar que alguien está dentro de un transporte público o en una planta de un edificio (superficies).</p>
+
+    <div class="example-box">
+      <div class="en">The cup is <strong>on</strong> the table. <button class="audio-btn" onclick="speak('The cup is on the table')">🔊</button></div>
+      <div class="es">La taza está sobre la mesa (superficie).</div>
+    </div>
+    <div class="example-box">
+      <div class="en">The picture is <strong>on</strong> the wall. <button class="audio-btn" onclick="speak('The picture is on the wall')">🔊</button></div>
+      <div class="es">El cuadro está en la pared.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">She is <strong>on</strong> the bus. <button class="audio-btn" onclick="speak('She is on the bus')">🔊</button></div>
+      <div class="es">Ella está en el autobús (transporte público).</div>
+    </div>
+    <div class="example-box">
+      <div class="en">My office is <strong>on</strong> the third floor. <button class="audio-btn" onclick="speak('My office is on the third floor')">🔊</button></div>
+      <div class="es">Mi oficina está en el tercer piso.</div>
+    </div>
+
+    <p><strong>Uso (tiempo):</strong> Lo utilizamos con días de la semana, fechas y fiestas.</p>
+    <div class="example-box">
+      <div class="en">I work <strong>on</strong> Mondays. <button class="audio-btn" onclick="speak('I work on Mondays')">🔊</button></div>
+      <div class="es">Trabajo los lunes.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">My birthday is <strong>on</strong> December 15th. <button class="audio-btn" onclick="speak('My birthday is on December 15th')">🔊</button></div>
+      <div class="es">Mi cumpleaños es el 15 de diciembre.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">We rest <strong>on</strong> holidays. <button class="audio-btn" onclick="speak('We rest on holidays')">🔊</button></div>
+      <div class="es">Descansamos en días festivos.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>📊 Tabla Comparativa Rápida</h2>
+    <table style="width:100%; border-collapse:collapse; margin-top:15px;">
+      <tr style="background:rgba(255,215,0,0.1);">
+        <th style="padding:12px; text-align:left; border:1px solid var(--border); color:var(--gold);">Preposición</th>
+        <th style="padding:12px; text-align:left; border:1px solid var(--border); color:var(--gold);">Lugar</th>
+        <th style="padding:12px; text-align:left; border:1px solid var(--border); color:var(--gold);">Tiempo</th>
+      </tr>
+      <tr>
+        <td style="padding:12px; border:1px solid var(--border); font-weight:700; color:var(--gold);">IN</td>
+        <td style="padding:12px; border:1px solid var(--border);">Dentro de, lugares cerrados, países, ciudades</td>
+        <td style="padding:12px; border:1px solid var(--border);">Meses, años, épocas, partes del día</td>
+      </tr>
+      <tr>
+        <td style="padding:12px; border:1px solid var(--border); font-weight:700; color:var(--gold);">AT</td>
+        <td style="padding:12px; border:1px solid var(--border);">Puntos específicos, edificios, eventos</td>
+        <td style="padding:12px; border:1px solid var(--border);">Horas, fiestas específicas</td>
+      </tr>
+      <tr>
+        <td style="padding:12px; border:1px solid var(--border); font-weight:700; color:var(--gold);">ON</td>
+        <td style="padding:12px; border:1px solid var(--border);">Superficies, transporte público, pisos</td>
+        <td style="padding:12px; border:1px solid var(--border);">Días de la semana, fechas</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="content-block">
+    <h2>⚡ Práctica Interactiva</h2>
+    
+    <h3>Ejercicio 1: IN, AT u ON (lugar)</h3>
+    <p>"The keys are ___ the table."</p>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb1')">in</button>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb1')">at</button>
+    <button class="quiz-option" onclick="checkQuiz(this, true, 'fb1')">on</button>
+    <div class="feedback" id="fb1"></div>
+
+    <h3>Ejercicio 2: IN, AT u ON (tiempo)</h3>
+    <p>"The meeting is ___ 3:00 PM."</p>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb2')">in</button>
+    <button class="quiz-option" onclick="checkQuiz(this, true, 'fb2')">at</button>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb2')">on</button>
+    <div class="feedback" id="fb2"></div>
+
+    <h3>Ejercicio 3: IN, AT u ON (lugar geográfico)</h3>
+    <p>"She lives ___ Canada."</p>
+    <button class="quiz-option" onclick="checkQuiz(this, true, 'fb3')">in</button>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb3')">at</button>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb3')">on</button>
+    <div class="feedback" id="fb3"></div>
+
+    <h3>Ejercicio 4: Días de la semana</h3>
+    <p>"I study English ___ Fridays."</p>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb4')">in</button>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb4')">at</button>
+    <button class="quiz-option" onclick="checkQuiz(this, true, 'fb4')">on</button>
+    <div class="feedback" id="fb4"></div>
+  </div>
+
+  <div class="bottom-nav">
+    <a href="adverbios.html" class="btn-nav btn-prev">← Anterior: Adverbios</a>
+    <a href="preposiciones-tiempo.html" class="btn-nav btn-next">Siguiente: Preposiciones de Tiempo →</a>
+  </div>
+</div>
+
+<script>
+function speak(text) {
+  if('speechSynthesis' in window) {
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = 'en-US';
+    utterance.rate = 0.9;
+    speechSynthesis.speak(utterance);
+  }
+}
+
+function checkQuiz(btn, isCorrect, feedbackId) {
+  const feedback = document.getElementById(feedbackId);
+  const options = btn.parentElement.querySelectorAll('.quiz-option');
+  options.forEach(opt => { opt.disabled = true; opt.style.cursor = 'default'; });
+  
+  if(isCorrect) {
+    btn.classList.add('correct');
+    feedback.innerHTML = '✅ ¡Correcto! <button class="audio-btn" onclick="speak(\'Correct!\')" style="margin-left:10px;">🔊</button>';
+    feedback.style.background = 'rgba(0,255,157,0.1)';
+    feedback.style.color = '#00FF9D';
+    speak('Correct!');
+  } else {
+    btn.classList.add('wrong');
+    feedback.textContent = '❌ Incorrecto. Intenta de nuevo.';
+    feedback.style.background = 'rgba(255,68,68,0.1)';
+    feedback.style.color = '#FF4444';
+    setTimeout(() => {
+      options.forEach(opt => { 
+        opt.disabled = false; 
+        opt.style.cursor = 'pointer';
+        opt.classList.remove('wrong');
+      });
+      feedback.style.display = 'none';
+    }, 2000);
+  }
+  feedback.style.display = 'block';
+}
+</script>
+</body>
+</html>
