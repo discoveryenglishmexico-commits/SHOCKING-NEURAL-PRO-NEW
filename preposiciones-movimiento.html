@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preposiciones de Movimiento | SHOCKING-NEURAL</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0A0E27; --glass: rgba(255,255,255,0.05); --border: rgba(255,255,255,0.12);
+  --gold: #FFD700; --orange: #F27D26; --emerald: #00FF9D;
+  --text: #F5F2ED; --muted: #8A94A6; --error: #FF4444;
+}
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+.container { max-width:1000px; margin:0 auto; padding:0 20px; }
+
+.top-nav { display:flex; justify-content:space-between; align-items:center; padding:20px 0; border-bottom:1px solid var(--border); margin-bottom:40px; }
+.btn-small { padding:8px 16px; background:var(--glass); border:1px solid var(--border); border-radius:20px; color:var(--text); text-decoration:none; font-size:0.85rem; transition:0.3s; display:flex; align-items:center; gap:8px; }
+.btn-small:hover { border-color:var(--gold); color:var(--gold); }
+
+.module-header { text-align:center; margin-bottom:50px; }
+.module-header h1 { font-family:'Orbitron',sans-serif; font-size:2.2rem; color:var(--gold); margin-bottom:10px; }
+.module-header p { color:var(--muted); font-size:1.1rem; }
+
+.content-block {
+  background:var(--glass); backdrop-filter:blur(16px); border:1px solid var(--border);
+  border-radius:16px; padding:30px; margin-bottom:30px; border-left:4px solid var(--gold);
+}
+.content-block h2 { font-family:'Orbitron',sans-serif; color:var(--gold); font-size:1.3rem; margin-bottom:15px; display:flex; align-items:center; gap:10px; }
+.content-block h3 { color:var(--orange); font-size:1.1rem; margin:20px 0 10px; }
+.content-block p, .content-block li { color:var(--text); margin-bottom:10px; font-size:1rem; }
+.content-block ul { padding-left:20px; margin-bottom:15px; }
+
+.highlight-box { background:rgba(255,215,0,0.1); border-left:3px solid var(--gold); padding:15px; margin:15px 0; border-radius:0 8px 8px 0; }
+.nbf-box { background:rgba(242,125,38,0.1); border-left:3px solid var(--orange); padding:15px; margin:15px 0; border-radius:0 8px 8px 0; }
+.example-box {
+  background:rgba(0,0,0,0.4); border:1px solid var(--border);
+  border-radius:8px; padding:15px; margin:10px 0;
+}
+.example-box .en { color:var(--emerald); font-weight:600; margin-bottom:5px; display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.example-box .es { color:var(--muted); font-size:0.95rem; }
+
+.audio-btn {
+  display:inline-flex; align-items:center; justify-content:center;
+  width:32px; height:32px; background:var(--gold); border:none;
+  border-radius:50%; color:#000; cursor:pointer; margin-left:10px;
+  transition:0.3s; font-size:0.9rem; flex-shrink:0;
+}
+.audio-btn:hover { background:var(--emerald); transform:scale(1.1); }
+
+.quiz-option {
+  display:block; width:100%; padding:15px; margin-bottom:10px; background:rgba(0,0,0,0.3);
+  border:1px solid var(--border); border-radius:8px; color:var(--text); text-align:left;
+  cursor:pointer; transition:0.3s; font-size:1rem;
+}
+.quiz-option:hover { border-color:var(--gold); background:rgba(255,215,0,0.05); }
+.quiz-option.correct { border-color:var(--emerald); background:rgba(0,255,157,0.2); color:var(--emerald); }
+.quiz-option.wrong { border-color:var(--error); background:rgba(255,68,68,0.2); color:var(--error); }
+.feedback { margin-top:10px; padding:10px; border-radius:8px; display:none; font-weight:600; }
+
+.bottom-nav { display:flex; justify-content:space-between; margin:60px 0 40px; flex-wrap:wrap; gap:15px; }
+.btn-nav {
+  padding:15px 30px; border-radius:30px; text-decoration:none; font-weight:700;
+  display:flex; align-items:center; gap:10px; transition:0.3s;
+}
+.btn-prev { background:var(--glass); border:1px solid var(--border); color:var(--text); }
+.btn-prev:hover { border-color:var(--gold); }
+.btn-next { background:linear-gradient(135deg, var(--gold), var(--orange)); color:#000; border:none; }
+.btn-next:hover { transform:translateY(-3px); box-shadow:0 10px 25px rgba(255,215,0,0.3); }
+
+@media(max-width:768px) {
+  .top-nav { flex-direction:column; gap:10px; }
+  .bottom-nav { flex-direction:column; }
+  .btn-nav { width:100%; justify-content:center; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <nav class="top-nav">
+    <a href="preposiciones-tiempo.html" class="btn-small">← Preposiciones de Tiempo</a>
+    <a href="https://discoveryenglishmexico-commits.github.io/SHOCKING-NEURAL-PRO-NEW/onboarding.html" class="btn-small">🏠 SHOCKING-NEURAL</a>
+  </nav>
+
+  <div class="module-header">
+    <h1>🚶 Preposiciones de Movimiento o Dirección</h1>
+    <p>Muestran movimiento de un lugar a otro. El primer grupo de 5 que el método NBF propone dominar.</p>
+  </div>
+
+  <div class="content-block">
+    <h2>🧠 Concepto Neurocognitivo</h2>
+    <p>Las preposiciones de movimiento o dirección se utilizan para mostrar <strong>movimiento de un lugar a otro</strong>. Estas preposiciones pertenecen al primer grupo de cinco que el método NBF propone profundizar, comprender e integrar en la estructura cognitiva.</p>
+    
+    <div class="nbf-box">
+      <strong>🎯 Enfoque NBF:</strong> Estas preposiciones resaltan los principios propuestos por el método, ya que otorgan valores que para el cerebro hispano son resueltos con <strong>verbos</strong> como: atravesar, pasar, subir, bajar, cruzar, entrar, quitar, entre otros. Se usan con mayor frecuencia cuando se requiere activar acciones verbales de movimiento y se encuentran <strong>después del verbo activado</strong>.
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>➡️ TO — "A / Hacia / Dirección a"</h2>
+    <p><strong>Interpretaciones comunes:</strong> a, hacia, dirección a (siempre indica movimiento)</p>
+    <p><strong>Uso:</strong> Es la preposición de movimiento o dirección más común. Se utiliza para mostrar movimiento en una dirección específica.</p>
+    
+    <div class="example-box">
+      <div class="en">I'm going <strong>to</strong> the store. <button class="audio-btn" onclick="speak('Im going to the store')">🔊</button></div>
+      <div class="es">Voy a la tienda.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">She walked <strong>to</strong> the park. <button class="audio-btn" onclick="speak('She walked to the park')">🔊</button></div>
+      <div class="es">Ella caminó hacia el parque.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">We traveled <strong>to</strong> Europe last year. <button class="audio-btn" onclick="speak('We traveled to Europe last year')">🔊</button></div>
+      <div class="es">Viajamos a Europa el año pasado.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>↔️ ACROSS — "Al otro lado de / De un lado a otro"</h2>
+    <p><strong>Interpretaciones comunes:</strong> al otro lado de; de un lado a otro</p>
+    <p><strong>Uso:</strong> Se utiliza para indicar movimiento hacia el lado opuesto.</p>
+    
+    <div class="example-box">
+      <div class="en">We swam <strong>across</strong> the river. <button class="audio-btn" onclick="speak('We swam across the river')">🔊</button></div>
+      <div class="es">Nadamos al otro lado del río.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">She walked <strong>across</strong> the street. <button class="audio-btn" onclick="speak('She walked across the street')">🔊</button></div>
+      <div class="es">Ella cruzó la calle.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>↗️ ALONG — "A lo largo de"</h2>
+    <p><strong>Interpretaciones comunes:</strong> a lo largo de</p>
+    
+    <div class="example-box">
+      <div class="en">We walked <strong>along</strong> the beach. <button class="audio-btn" onclick="speak('We walked along the beach')">🔊</button></div>
+      <div class="es">Caminamos a lo largo de la playa.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">They drove <strong>along</strong> the highway. <button class="audio-btn" onclick="speak('They drove along the highway')">🔊</button></div>
+      <div class="es">Condujeron a lo largo de la autopista.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>🔄 AROUND — "Alrededor de"</h2>
+    <p><strong>Interpretaciones comunes:</strong> alrededor de</p>
+    
+    <div class="example-box">
+      <div class="en">The children ran <strong>around</strong> the tree. <button class="audio-btn" onclick="speak('The children ran around the tree')">🔊</button></div>
+      <div class="es">Los niños corrieron alrededor del árbol.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">We traveled <strong>around</strong> the world. <button class="audio-btn" onclick="speak('We traveled around the world')">🔊</button></div>
+      <div class="es">Viajamos alrededor del mundo.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>⬇️ DOWN — "Abajo / Hacia abajo"</h2>
+    <p><strong>Interpretaciones comunes:</strong> abajo</p>
+    <p><strong>Uso:</strong> Indica movimiento de una posición superior a una posición inferior.</p>
+    
+    <div class="example-box">
+      <div class="en">She walked <strong>down</strong> the stairs. <button class="audio-btn" onclick="speak('She walked down the stairs')">🔊</button></div>
+      <div class="es">Ella bajó las escaleras.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">The ball rolled <strong>down</strong> the hill. <button class="audio-btn" onclick="speak('The ball rolled down the hill')">🔊</button></div>
+      <div class="es">La pelota rodó colina abajo.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>🚪 INTO — "En / Dentro de" (movimiento hacia adentro)</h2>
+    <p><strong>Interpretaciones comunes:</strong> en, dentro de</p>
+    
+    <div class="example-box">
+      <div class="en">He jumped <strong>into</strong> the pool. <button class="audio-btn" onclick="speak('He jumped into the pool')">🔊</button></div>
+      <div class="es">Él saltó dentro de la alberca.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">She walked <strong>into</strong> the room. <button class="audio-btn" onclick="speak('She walked into the room')">🔊</button></div>
+      <div class="es">Ella entró a la habitación.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>🔙 OFF — "Más distante / Más lejano / Fuera de"</h2>
+    <p><strong>Interpretaciones comunes:</strong> más distante, más lejano</p>
+    
+    <div class="example-box">
+      <div class="en">He took the book <strong>off</strong> the shelf. <button class="audio-btn" onclick="speak('He took the book off the shelf')">🔊</button></div>
+      <div class="es">Él quitó el libro del estante.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">She got <strong>off</strong> the bus. <button class="audio-btn" onclick="speak('She got off the bus')">🔊</button></div>
+      <div class="es">Ella se bajó del autobús.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>⬆️ ONTO — "En / Sobre / Por encima de / Arriba de" (movimiento hacia)</h2>
+    <p><strong>Interpretaciones comunes:</strong> en, sobre, por encima de, arriba de</p>
+    
+    <div class="example-box">
+      <div class="en">The cat jumped <strong>onto</strong> the table. <button class="audio-btn" onclick="speak('The cat jumped onto the table')">🔊</button></div>
+      <div class="es">El gato saltó sobre la mesa.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">He climbed <strong>onto</strong> the roof. <button class="audio-btn" onclick="speak('He climbed onto the roof')">🔊</button></div>
+      <div class="es">Él trepó al techo.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>🌉 OVER — "Sobre / Encima de / Arriba de" (cruzando por encima)</h2>
+    <p><strong>Interpretaciones comunes:</strong> sobre, encima de, arriba de</p>
+    
+    <div class="example-box">
+      <div class="en">The bird flew <strong>over</strong> the house. <button class="audio-btn" onclick="speak('The bird flew over the house')">🔊</button></div>
+      <div class="es">El pájaro voló sobre la casa.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">He jumped <strong>over</strong> the fence. <button class="audio-btn" onclick="speak('He jumped over the fence')">🔊</button></div>
+      <div class="es">Él saltó por encima de la cerca.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>➡️ PAST — "Por delante de"</h2>
+    <p><strong>Interpretaciones comunes:</strong> por delante</p>
+    
+    <div class="example-box">
+      <div class="en">She walked <strong>past</strong> the store. <button class="audio-btn" onclick="speak('She walked past the store')">🔊</button></div>
+      <div class="es">Ella caminó por delante de la tienda.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">The car drove <strong>past</strong> us. <button class="audio-btn" onclick="speak('The car drove past us')">🔊</button></div>
+      <div class="es">El carro pasó por delante de nosotros.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>🕳️ THROUGH — "A través de / Por"</h2>
+    <p><strong>Interpretaciones comunes:</strong> a través de, por</p>
+    <p><strong>Uso:</strong> Se usa para mostrar movimiento dentro de un espacio delimitado o cerrado.</p>
+    
+    <div class="example-box">
+      <div class="en">We walked <strong>through</strong> the tunnel. <button class="audio-btn" onclick="speak('We walked through the tunnel')">🔊</button></div>
+      <div class="es">Caminamos a través del túnel.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">The light came <strong>through</strong> the window. <button class="audio-btn" onclick="speak('The light came through the window')">🔊</button></div>
+      <div class="es">La luz entró por la ventana.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>🎯 TOWARD(S) — "Hacia / Con dirección a"</h2>
+    <p><strong>Interpretaciones comunes:</strong> hacia, con dirección a</p>
+    
+    <div class="example-box">
+      <div class="en">She walked <strong>toward</strong> the door. <button class="audio-btn" onclick="speak('She walked toward the door')">🔊</button></div>
+      <div class="es">Ella caminó hacia la puerta.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">He moved <strong>towards</strong> the exit. <button class="audio-btn" onclick="speak('He moved towards the exit')">🔊</button></div>
+      <div class="es">Él se movió hacia la salida.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>⬆️ UP — "Hacia arriba"</h2>
+    <p><strong>Interpretaciones comunes:</strong> hacia arriba</p>
+    <p><strong>Uso:</strong> Se utiliza para indicar el movimiento de una posición inferior a una posición superior.</p>
+    
+    <div class="example-box">
+      <div class="en">She climbed <strong>up</strong> the mountain. <button class="audio-btn" onclick="speak('She climbed up the mountain')">🔊</button></div>
+      <div class="es">Ella subió la montaña.</div>
+    </div>
+    <div class="example-box">
+      <div class="en">He ran <strong>up</strong> the stairs. <button class="audio-btn" onclick="speak('He ran up the stairs')">🔊</button></div>
+      <div class="es">Él corrió escaleras arriba.</div>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2>⚡ Práctica Interactiva</h2>
+    
+    <h3>Ejercicio 1: TO (dirección)</h3>
+    <p>"I'm going ___ the office."</p>
+    <button class="quiz-option" onclick="checkQuiz(this, true, 'fb1')">to</button>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb1')">across</button>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb1')">through</button>
+    <div class="feedback" id="fb1"></div>
+
+    <h3>Ejercicio 2: THROUGH (espacio delimitado)</h3>
+    <p>"We drove ___ the tunnel."</p>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb2')">over</button>
+    <button class="quiz-option" onclick="checkQuiz(this, true, 'fb2')">through</button>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb2')">onto</button>
+    <div class="feedback" id="fb2"></div>
+
+    <h3>Ejercicio 3: UP (movimiento hacia arriba)</h3>
+    <p>"She walked ___ the stairs."</p>
+    <button class="quiz-option" onclick="checkQuiz(this, true, 'fb3')">up</button>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb3')">down</button>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb3')">off</button>
+    <div class="feedback" id="fb3"></div>
+
+    <h3>Ejercicio 4: ACROSS (cruzar)</h3>
+    <p>"He swam ___ the river."</p>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb4')">along</button>
+    <button class="quiz-option" onclick="checkQuiz(this, true, 'fb4')">across</button>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb4')">around</button>
+    <div class="feedback" id="fb4"></div>
+
+    <h3>Ejercicio 5: INTO (movimiento hacia adentro)</h3>
+    <p>"The dog jumped ___ the car."</p>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb5')">onto</button>
+    <button class="quiz-option" onclick="checkQuiz(this, true, 'fb5')">into</button>
+    <button class="quiz-option" onclick="checkQuiz(this, false, 'fb5')">off</button>
+    <div class="feedback" id="fb5"></div>
+  </div>
+
+  <div class="bottom-nav">
+    <a href="preposiciones-tiempo.html" class="btn-nav btn-prev">← Anterior: Preposiciones de Tiempo</a>
+    <a href="elementos.html" class="btn-nav btn-next">Volver al Hub de Elementos →</a>
+  </div>
+</div>
+
+<script>
+function speak(text) {
+  if('speechSynthesis' in window) {
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = 'en-US';
+    utterance.rate = 0.9;
+    speechSynthesis.speak(utterance);
+  }
+}
+
+function checkQuiz(btn, isCorrect, feedbackId) {
+  const feedback = document.getElementById(feedbackId);
+  const options = btn.parentElement.querySelectorAll('.quiz-option');
+  options.forEach(opt => { opt.disabled = true; opt.style.cursor = 'default'; });
+  
+  if(isCorrect) {
+    btn.classList.add('correct');
+    feedback.innerHTML = '✅ ¡Correcto! <button class="audio-btn" onclick="speak(\'Correct!\')" style="margin-left:10px;">🔊</button>';
+    feedback.style.background = 'rgba(0,255,157,0.1)';
+    feedback.style.color = '#00FF9D';
+    speak('Correct!');
+  } else {
+    btn.classList.add('wrong');
+    feedback.textContent = '❌ Incorrecto. Intenta de nuevo.';
+    feedback.style.background = 'rgba(255,68,68,0.1)';
+    feedback.style.color = '#FF4444';
+    setTimeout(() => {
+      options.forEach(opt => { 
+        opt.disabled = false; 
+        opt.style.cursor = 'pointer';
+        opt.classList.remove('wrong');
+      });
+      feedback.style.display = 'none';
+    }, 2000);
+  }
+  feedback.style.display = 'block';
+}
+</script>
+</body>
+</html>
